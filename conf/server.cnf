@@ -5,7 +5,7 @@ prompt = no
 distinguished_name = req_distinguished_name
 [ req_distinguished_name ]
 #Replace *.example.com with your real domain (e.g., *.yourdomain.com)
-commonName = *.example.com
+commonName = *.wlan.local
 
 [ req_ext ]
 basicConstraints = CA:FALSE

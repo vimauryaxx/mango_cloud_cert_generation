@@ -2,10 +2,19 @@
 default_md = sha256
 prompt = no
 distinguished_name = req_distinguished_name
+x509_extensions = v3_ca
+
 [ req_distinguished_name ]
 commonName = MangoCloud Root CA
 countryName = IN
 stateOrProvinceName = UP
 organizationName = Router Architects
 organizationalUnitName  = MangoCloud
+
+[ v3_ca ]
+basicConstraints = critical, CA:TRUE
+keyUsage = critical, cRLSign, keyCertSign
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid:always,issuer
+
 
